@@ -5,10 +5,10 @@ import { Badge } from "@/components/ui/badge";
 
 const projects = [
   {
-    title: "SkillPath AI",
-    description: "An intelligent career roadmap and workforce planning platform leveraging Generative AI, Machine Learning, and NLP to provide personalized career guidance and identify skill gaps.",
-    icon: Brain,
-    tech: ["GenAI", "Machine Learning", "NLP", "Data Analytics"],
+    title: "SigHunter",
+    description: "Python-based security platform implementing a multi-phase security assessment workflow for attack surface discovery and threat identification.",
+    icon: ShieldAlert,
+    tech: ["Python", "Recon", "Vulnerability Assessment", "Automation"],
     github: "#",
     demo: "#",
     color: "text-primary",
@@ -16,10 +16,10 @@ const projects = [
     border: "border-primary/20"
   },
   {
-    title: "AI-driven NIDS",
-    description: "Intelligent Network Intrusion Detection System using Machine Learning algorithms to detect network anomalies and potential security threats in real-time.",
-    icon: ShieldAlert,
-    tech: ["Python", "Scikit-learn", "Snort", "Pandas", "ML"],
+    title: "Night Spector",
+    description: "Automated Recon & Security Scanning Tool. Python-based reconnaissance framework for attack surface mapping, asset discovery, and security assessment automation.",
+    icon: Terminal,
+    tech: ["Python", "Port Scanning", "Endpoint Discovery", "OSINT"],
     github: "#",
     demo: "#",
     color: "text-emerald-400",
@@ -27,26 +27,15 @@ const projects = [
     border: "border-emerald-400/20"
   },
   {
-    title: "Centralized Log Monitoring",
-    description: "Enterprise-grade log monitoring solution built on Google Cloud Platform with Wazuh SIEM for comprehensive security event management and alerting.",
-    icon: Server,
-    tech: ["GCP", "Wazuh SIEM", "Elasticsearch", "Docker"],
+    title: "Security Log Analyzer",
+    description: "Centralized log analysis solution to identify suspicious activities across system and web server environments, detecting brute-force attempts and authentication anomalies.",
+    icon: Activity,
+    tech: ["Log Analysis", "Incident Investigation", "Defensive Security"],
     github: "#",
     demo: "#",
     color: "text-blue-400",
     bg: "bg-blue-400/10",
     border: "border-blue-400/20"
-  },
-  {
-    title: "WiFi Jammer Project",
-    description: "Educational project demonstrating wireless network disruption techniques for understanding WiFi security vulnerabilities and defense mechanisms.",
-    icon: Wifi,
-    tech: ["Python", "Linux", "Wireless Security", "Scapy"],
-    github: "#",
-    demo: "#",
-    color: "text-purple-400",
-    bg: "bg-purple-400/10",
-    border: "border-purple-400/20"
   }
 ];
 

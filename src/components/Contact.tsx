@@ -125,9 +125,9 @@ export function Contact() {
  
             <div className="space-y-6">
               {[
-                { icon: Mail, label: "COMM_ARRAY_01", value: "sathish1012cybok@gmail.com", href: "mailto:sathish1012cybok@gmail.com", color: "text-primary" },
-                { icon: Phone, label: "VOICE_LINK_22", value: "+91 95971 24881", href: "tel:+919597124881", color: "text-blue-400" },
-                { icon: MapPin, label: "GEO_BASE_LOC", value: "Tamil Nadu, India", href: "#", color: "text-zinc-500" }
+                { icon: Mail, label: "COMM_ARRAY_01", value: "bharaniarun2004@gmail.com", href: "mailto:bharaniarun2004@gmail.com", color: "text-primary" },
+                { icon: Phone, label: "VOICE_LINK_22", value: "+91 8270495271", href: "tel:+918270495271", color: "text-blue-400" },
+                { icon: MapPin, label: "GEO_BASE_LOC", value: "Pudukkottai, Tamil Nadu", href: "#", color: "text-zinc-500" }
               ].map((item, index) => (
                 <a
                   key={index}

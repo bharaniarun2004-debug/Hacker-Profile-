@@ -9,9 +9,8 @@ import {
 
 const roles = [
   "Certified Penetration Tester",
-  "Cybersecurity Researcher",
-  "Ethical Hacker",
-  "Automation Engineer"
+  "Red Teamer",
+  "Cyber Security Professional"
 ];
 
 export function Hero() {
@@ -74,12 +73,12 @@ export function Hero() {
 
               <div className="space-y-4">
                 <h1 className="text-[4.5rem] md:text-[8rem] font-display font-black tracking-tighter leading-[0.85] text-foreground">
-                  Sathish <span className="text-primary italic">M.</span>
+                  Bharani <span className="text-primary italic">A.</span>
                 </h1>
                 <div className="pt-6">
                   <span className="text-2xl md:text-4xl font-display font-bold text-muted-foreground/60 tracking-tight leading-none">
                     Certified Penetration Tester <br />
-                    & Security Researcher
+                    & Red Teamer
                   </span>
                 </div>
               </div>
@@ -87,7 +86,7 @@ export function Hero() {
               <div className="flex items-center gap-4 bg-secondary/20 w-fit px-5 py-2.5 rounded-2xl border border-white/5 backdrop-blur-sm">
                 <Terminal className="w-4 h-4 text-primary" />
                 <span className="text-lg font-mono text-foreground font-bold">
-                  root@cybok:~# <span className="text-primary">{displayText}</span>
+                  root@bharani:~# <span className="text-primary">{displayText}</span>
                   <span className="animate-pulse ml-1 text-primary">_</span>
                 </span>
               </div>
@@ -105,7 +104,7 @@ export function Hero() {
                 onClick={() => {
                   const link = document.createElement('a');
                   link.href = '/resume.pdf';
-                  link.download = 'Sathish_M_Resume.pdf';
+                  link.download = 'Bharani_A_Resume.pdf';
                   link.click();
                 }}
               >
@@ -122,10 +121,10 @@ export function Hero() {
 
             <div className="flex items-center gap-10 pt-10">
               {[
-                { Icon: Github, href: "https://github.com/cybok10", label: "GitHub" },
-                { Icon: Linkedin, href: "https://linkedin.com/in/amsathish", label: "LinkedIn" },
-                { Icon: Target, href: "https://tryhackme.com/p/cybok", label: "TryHackMe" },
-                { Icon: Mail, href: "mailto:sathish1012cybok@gmail.com", label: "Email" }
+                { Icon: Github, href: "https://github.com/BharaniArun", label: "GitHub" },
+                { Icon: Linkedin, href: "https://linkedin.com/in/bharaniarun", label: "LinkedIn" },
+                { Icon: Target, href: "https://tryhackme.com/bharaniarunachal", label: "TryHackMe" },
+                { Icon: Mail, href: "mailto:bharaniarun2004@gmail.com", label: "Email" }
               ].map((social, i) => (
                 <a
                   key={i}
@@ -152,10 +151,10 @@ export function Hero() {
               {/* Refined Image Container */}
               <div className="absolute inset-0 rounded-[4rem] overflow-hidden border border-white/5 bg-secondary/10 shadow-3xl">
                 <img
-                  src="/avatar.png"
-                  alt="Sathish M"
-                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-90 grayscale hover:grayscale-0"
-                />
+ 		 src="/avatar.png"
+  		 alt="Bharani A"
+ 		 className="w-full h-full object-cover object-top transition-transform duration-1000 group-hover:scale-105 opacity-100"
+		/>
                 <div className="absolute inset-0 bg-gradient-to-tr from-background via-transparent to-primary/10" />
               </div>
 

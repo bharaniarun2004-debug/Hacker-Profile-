@@ -113,7 +113,7 @@ export function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="text-2xl font-display font-black tracking-tight group-hover:text-primary transition-colors">
-                SATHISH <span className="text-primary italic">M.</span>
+                BHARANI <span className="text-primary italic">A.</span>
               </span>
               <span className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground leading-none opacity-50">Operational Intel</span>
             </div>

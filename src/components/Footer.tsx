@@ -22,9 +22,9 @@ export function Footer() {
   ];
 
   const socialLinks = [
-    { icon: Github, href: "https://github.com/cybok10", label: "GitHub" },
-    { icon: Linkedin, href: "https://linkedin.com/in/sathish-m-cybok", label: "LinkedIn" },
-    { icon: Mail, href: "mailto:sathish1012cybok@gmail.com", label: "Email" }
+    { icon: Github, href: "https://github.com/BharaniArun", label: "GitHub" },
+    { icon: Linkedin, href: "https://linkedin.com/in/bharaniarun", label: "LinkedIn" },
+    { icon: Mail, href: "mailto:bharaniarun2004@gmail.com", label: "Email" }
   ];
 
   return (
@@ -45,7 +45,7 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="text-2xl font-display font-black tracking-tight text-white leading-none">
-                  Sathish <span className="text-primary">M.</span>
+                  Bharani <span className="text-primary">A.</span>
                 </span>
                 <span className="text-[10px] font-mono uppercase tracking-[0.3em] text-muted-foreground mt-1">
                   Security Intellectual
@@ -131,7 +131,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 text-[10px] font-bold text-zinc-600 uppercase tracking-[0.2em]">
-            <p>© {currentYear} SATHISH M. ALL RIGHTS RESERVED.</p>
+            <p>© {currentYear} BHARANI A. ALL RIGHTS RESERVED.</p>
             <span className="hidden md:block w-1 h-1 rounded-full bg-zinc-800" />
             <p className="flex items-center gap-2">
               Built with <Heart className="w-3 h-3 text-red-500 fill-red-500" /> & Precision

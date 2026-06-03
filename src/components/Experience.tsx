@@ -4,25 +4,39 @@ import { Badge } from "@/components/ui/badge";
 
 const experiences = [
   {
-    title: "Penetration Testing Intern",
-    company: "Cyber Nerd",
-    period: "Aug 2025 - Oct 2025",
-    description: "Ethical Hacking and System Hardening. Conducted vulnerability assessments and penetration testing on web applications to identify critical security flaws.",
-    tools: ["Burp Suite", "Nmap", "Metasploit", "OWASP ZAP"]
-  },
-  {
-    title: "Ethical Hacking Intern",
-    company: "Internship Studio",
-    period: "Jun 2024 - Aug 2024",
-    description: "Vulnerability assessments and digital footprinting. Executed penetration tests on controlled environments, documenting findings and remediation strategies.",
-    tools: ["Kali Linux", "SQLMap", "Wireshark", "Python"]
+    title: "Red Teamer",
+    company: "Threatvet.com",
+    period: "03/2026 - Ongoing",
+    description: "Successfully conducted web application security assessments involving vulnerability discovery, validation, and reporting. Performed security testing and reconnaissance using Burp Suite, Acunetix, ReconFTW, and custom methodologies to identify and validate vulnerabilities such as Cross-Site Scripting (XSS), HTML Injection, authentication weaknesses, and access control issues. Conducted JavaScript security analysis to identify exposed application logic, security weaknesses, and potential attack vectors. Assisted in application and container security assessments, vulnerability verification, risk assessment, and preparation of professional security assessment reports. Supported security monitoring, threat detection, log analysis, and incident response activities while collaborating with security teams to validate findings and recommend remediation strategies.",
+    tools: ["Acunetix", "Burp Suite", "ReconFTW", "JavaScript"]
   },
   {
     title: "Security Intern",
-    company: "The Red Users",
-    period: "Nov 2024 - Dec 2024",
-    description: "Threat analysis and security research. Assisted in implementing security controls and incident response protocols for simulated attack vectors.",
-    tools: ["Wazuh", "Linux", "Security Analysis"]
+    company: "Skillmate.ai",
+    period: "11/2025 - Ongoing",
+    description: "Performed API discovery, endpoint enumeration, and security testing to identify vulnerabilities across web applications and APIs. Investigated security incidents, analyzed attack scenarios, and contributed to incident response activities and security assessment reporting. Utilized Splunk and centralized log monitoring platforms for threat analysis, security event investigation, IOC analysis, alert validation, and event correlation. Identified and responsibly reported security vulnerabilities across internal and client-facing applications while participating in advanced security assessments of modern web applications, including Next.js-based environments. Collaborated with cross-functional teams to validate findings, assess business impact, and recommend remediation measures. Led security testing activities under senior mentorship, contributing to project delivery, while also assisting junior interns with vulnerability assessment methodologies, reconnaissance techniques, and report preparation. Actively engaged with cybersecurity professionals and security communities to enhance technical expertise and industry knowledge.",
+    tools: ["Splunk", "Next.js", "API Security", "Log Analysis"]
+  },
+  {
+    title: "Penetration Testing Intern",
+    company: "Cyber Nerd",
+    period: "08/2025 - 09/2025",
+    description: "Performed web application and network security assessments in controlled laboratory environments, conducting vulnerability assessments and exploitation exercises focused on authentication, access control, and system security weaknesses. Carried out Linux and Windows privilege escalation research, security validation activities, and threat emulation exercises to understand adversary tactics, techniques, and procedures (TTPs). Conducted OSINT investigations, attack surface analysis, subdomain enumeration, and vulnerability discovery using industry-standard security tools. Developed automated reconnaissance and security assessment scripts using Python and Bash while researching secure system configurations, defensive controls, and security monitoring methodologies. Participated in phishing awareness simulations and social engineering assessments for educational purposes and prepared detailed technical documentation, proof-of-concept demonstrations, walkthroughs, and professional VAPT reports. Strengthened practical expertise in OWASP Top 10, network security, system security, and offensive security methodologies.",
+    tools: ["Linux", "Windows", "Python", "Bash", "OWASP Top 10"]
+  },
+  {
+    title: "IoT Intern",
+    company: "Internship Studio",
+    period: "08/2024 - 09/2024",
+    description: "Developed and deployed IoT-based solution for automation and remote monitoring.",
+    tools: ["Arduino", "ESP8266", "MQTT"]
+  },
+  {
+    title: "Ethical Hacking Internship",
+    company: "Internship Studio",
+    period: "06/2024 - 08/2024",
+    description: "Performed web application vulnerability assessments in lab environments. Practiced identifying SQL Injection, XSS, and authentication flaws.",
+    tools: ["Burp Suite", "Nmap", "Recon"]
   }
 ];
 
@@ -91,9 +105,9 @@ export function Experience() {
                         </p>
                       </div>
 
-                      <p className="text-lg text-muted-foreground leading-relaxed font-medium">
-                        {exp.description}
-                      </p>
+                      <p className="text-lg text-muted-foreground leading-relaxed font-medium text-justify">
+  		      {exp.description}
+		      </p>
 
                       <div className="flex flex-wrap gap-2 pt-8 border-t border-white/5">
                         {exp.tools.map((tool) => (

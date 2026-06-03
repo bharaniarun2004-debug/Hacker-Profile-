@@ -1,14 +1,44 @@
 import { motion } from "framer-motion";
-import { Flag, Users, Code, Trophy, Sparkles, Target } from "lucide-react";
+import { Flag, Users, Code, Trophy, Sparkles, Shield, Award, Target } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 const activities = [
-  {
-    title: "Active CTF Player",
-    description: "Participating in Capture The Flag competitions on TryHackMe, PicoCTF, and PortSwigger Web Security Academy to sharpen offensive security skills.",
+   {
+    title: "CERT-In Vulnerability Disclosure",
+    description: "Reported an input validation vulnerability in the Poshan Abhiyaan platform, which was acknowledged by CERT-In (CERTIn-65665825) through responsible disclosure practices.",
+    icon: Shield,
+    category: "Security Research",
+    status: "Acknowledged",
+    color: "text-green-400",
+    bg: "bg-green-400/10",
+    border: "border-green-400/20"
+   },
+   {
+    title: "Thiran CTF 2025",
+    description: "Secured 21st place in Thiran CTF 2025 by solving web security, cryptography, reverse engineering, and exploitation challenges.",
+    icon: Trophy,
+    category: "Competition",
+    status: "21st Place",
+    color: "text-yellow-400",
+    bg: "bg-yellow-400/10",
+    border: "border-yellow-400/20"
+   },
+   {
+    title: "Prompt Engineering Challenge",
+    description: "Achieved 3rd place in the Prompt Engineering competition at VIHANSA, demonstrating effective AI prompt design and problem-solving skills.",
+    icon: Award,
+    category: "Competition",
+    status: "3rd Place",
+    color: "text-purple-400",
+    bg: "bg-purple-400/10",
+    border: "border-purple-400/20"
+   },
+   {
+    title: "Capture The Flag (CTF) - VIHANSA 2K2",
+    description: "Secured 2nd place in the Capture The Flag (CTF) competition at VIHANSA 2K2 by successfully identifying and exploiting security challenges.",
     icon: Flag,
     category: "Competition",
-    status: "Active",
+    status: "2nd Place",
     color: "text-red-400",
     bg: "bg-red-400/10",
     border: "border-red-400/20"

@@ -4,52 +4,60 @@ import { Badge } from "@/components/ui/badge";
 
 const certifications = [
   {
-    title: "Certified Penetration Testing",
-    issuer: "RedTeam Hacker Academy",
-    date: "2025_EXP",
-    id: "CPT-2025-X82",
-    status: "Ongoing",
+    title: "Red Team Certified Penetration Tester",
+    issuer: "Red Team",
+    date: "2024",
+    id: "RT-CPT",
+    status: "Completed",
     level: "Lv 4"
   },
   {
-    title: "Advanced Ethical Hacking",
-    issuer: "GUVI",
-    date: "OCT_2025",
-    id: "AEH-8821-V2",
+    title: "Microsoft Azure Fundamentals",
+    issuer: "Microsoft",
+    date: "04/2024",
+    id: "AZ-900",
     status: "Completed",
     level: "Lv 3"
   },
   {
-    title: "Cybersecurity & Hacking",
-    issuer: "Internship Studio",
-    date: "AUG_2024",
-    id: "CSEH-24-01",
+    title: "Networking Basics",
+    issuer: "Cisco",
+    date: "08/2024",
+    id: "CSCO-NET",
     status: "Completed",
     level: "Lv 3"
   },
   {
-    title: "Wireshark & Metasploit",
-    issuer: "Infosys Springboard",
-    date: "DEC_2024",
-    id: "INF-WM-992",
-    status: "Completed",
-    level: "Lv 2"
-  },
-  {
-    title: "C & C++ Programming",
-    issuer: "TCEDS",
-    date: "SEP_2022",
-    id: "TCEDS-DEV-22",
-    status: "Completed",
-    level: "Lv 2"
-  },
-  {
-    title: "Linux & Network Security",
+    title: "Ethical Hacking Course",
     issuer: "Udemy",
-    date: "FY_2024",
-    id: "UDMY-SEC-24",
+    date: "02/2025",
+    id: "UDMY-EH",
+    status: "Completed",
+    level: "Lv 2"
+  },
+ {
+    title: "Ethical Hacking",
+    issuer: "Udemy",
+    date: "MM/YYYY",
+    id: "UDEMY-EH",
+    status: "Completed (70%)",
+    level: "Lv 2"
+},
+{
+    title: "SAP Course",
+    issuer: "GUVI",
+    date: "MM/YYYY",
+    id: "GUVI-SAP",
     status: "Completed",
     level: "Lv 1"
+},
+  {
+    title: "Programming in Java",
+    issuer: "NPTEL",
+    date: "10/2024",
+    id: "NPTEL-JAVA",
+    status: "Completed",
+    level: "Lv 2"
   }
 ];
 

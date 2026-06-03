@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import {
   Shield, Cloud, Zap, Target,
-  Box, Skull, ExternalLink,
+  Box, Skull, ExternalLink, Code, 
   Terminal, Cpu, Activity, Info
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -9,69 +9,99 @@ import { Progress } from "@/components/ui/progress";
 
 const skillCategories = [
   {
-    id: "offensive",
-    title: "Offensive Operations",
-    subtitle: "Red Team & Exploitation",
+    id: "websec",
+    title: "Web App Security",
+    subtitle: "Vulnerabilities & Testing",
     icon: Shield,
     skills: [
-      { name: "Penetration Testing", level: 95 },
-      { name: "Metasploit", level: 90 },
-      { name: "Burp Suite Pro", level: 85 },
-      { name: "Nmap Scanning", level: 95 },
-      { name: "Exploit Dev", level: 75 },
-      { name: "Social Engineering", level: 80 }
+      { name: "Auth & Session Mgt", level: 95 },
+      { name: "Access Control (IDOR)", level: 90 },
+      { name: "API Sec (REST, JWT)", level: 90 },
+      { name: "Input Val (SQLi, XSS)", level: 95 },
+      { name: "JS Analysis", level: 85 },
+      { name: "OWASP Top 10", level: 98 }
     ]
   },
   {
-    id: "coding",
-    title: "Programming / Dev",
-    subtitle: "Automation & Tooling",
+    id: "offensive",
+    title: "Offensive Security",
+    subtitle: "Red Team & Assessment",
     icon: Terminal,
     skills: [
-      { name: "Python", level: 92 },
-      { name: "Bash / Zsh", level: 95 },
-      { name: "Java (Spring)", level: 80 },
-      { name: "Rust / Go", level: 70 },
-      { name: "JavaScript", level: 88 },
-      { name: "Tool Automation", level: 90 }
+      { name: "VAPT", level: 95 },
+      { name: "Attack Surface Recon", level: 90 },
+      { name: "OSINT Gathering", level: 85 },
+      { name: "Privilege Escalation", level: 80 },
+      { name: "Threat Emulation", level: 75 },
+      { name: "Vuln Validation", level: 92 }
     ]
   },
   {
-    id: "cloud",
-    title: "Infrastucture",
-    subtitle: "Cloud & Network Security",
+    id: "secops",
+    title: "SecOps & Defense",
+    subtitle: "Monitoring & IR",
     icon: Cloud,
     skills: [
-      { name: "AWS Security", level: 85 },
-      { name: "Docker Hardening", level: 90 },
-      { name: "Kubernetes Sec", level: 75 },
-      { name: "API Security", level: 88 },
-      { name: "Linux Admin", level: 95 },
-      { name: "CI/CD Security", level: 82 }
+      { name: "Incident Response", level: 85 },
+      { name: "Threat Detection", level: 88 },
+      { name: "IOC Analysis", level: 85 },
+      { name: "Security Monitoring", level: 90 },
+      { name: "SIEM & Log Analysis", level: 88 },
+      { name: "MITRE ATT&CK", level: 80 }
     ]
-  }
+  },
+  {
+  id: "programming",
+  title: "Programming",
+  subtitle: "Development & Scripting",
+  icon: Code,
+  skills: [
+    { name: "HTML", level: 90 },
+    { name: "CSS", level: 85 },
+    { name: "JavaScript", level: 80 },
+    { name: "Bash", level: 75 },
+    { name: "C", level: 70 },
+    { name: "C++", level: 70 },
+    { name: "Java", level: 90 },
+    { name: "Python", level: 75 }
+  ]
+},
+  {
+  id: "cloudsec",
+  title: "Cloud Security",
+  subtitle: "AWS • Azure • GCP",
+  icon: Cloud,
+  skills: [
+    { name: "AWS IAM", level: 85 },
+    { name: "S3 Security", level: 80 },
+    { name: "Azure Security", level: 75 },
+    { name: "Cloud Misconfig Review", level: 85 },
+    { name: "Docker Security", level: 75 },
+    { name: "Kubernetes Basics", level: 70 }
+  ]
+}
 ];
 
 const platforms = [
   {
     name: "TryHackMe",
-    stat: "Global Top 1%",
-    url: "https://tryhackme.com/p/cybok",
+    stat: "Level: Advanced",
+    url: "https://tryhackme.com/bharaniarunachal",
     icon: Target,
     accent: "text-red-500",
   },
   {
-    name: "HackTheBox",
-    stat: "Hacker Tier",
-    url: "https://app.hackthebox.com/profile/cybok10",
+    name: "GitHub",
+    stat: "Projects & Tools",
+    url: "https://github.com/BharaniArun",
     icon: Box,
     accent: "text-emerald-500",
   },
   {
-    name: "Kali Linux",
-    stat: "Level: Advanced",
-    url: "https://www.kali.org/",
-    icon: Skull,
+    name: "LinkedIn",
+    stat: "Professional Network",
+    url: "https://linkedin.com/in/bharaniarun",
+    icon: Activity,
     accent: "text-blue-500",
   }
 ];

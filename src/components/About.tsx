@@ -4,11 +4,18 @@ import { Badge } from "@/components/ui/badge";
 
 const education = [
   {
-    degree: "B.E. Computer Science and Engineering",
-    institution: "Dhanalakshmi Srinivasan Engineering College , Perambalur",
-    details: "Focusing on Distributed Systems, Cloud Architecture, and Security.",
-    year: "2022 — 2026",
-    cgpa: "8.65"
+    degree: "Bachelor of Engineering, Computer Science And Engineering",
+    institution: "Dhanalakshmi Srinivasan Engineering College (Autonomous)",
+    details: "Expected Graduation: Aug 2026",
+    year: "2022 — 08/2026",
+    cgpa: "9.22"
+  },
+  {
+    degree: "Higher Secondary Certificate",
+    institution: "Amirtha Vidya Vikaas Higher secondary school",
+    details: "Aranthangi, Tamilnadu",
+    year: "06/2020 — 06/2022",
+    cgpa: "88%"
   }
 ];
 
@@ -47,15 +54,15 @@ export function About() {
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
                   <p className="text-lg text-muted-foreground leading-relaxed font-medium">
-                    I am a results-driven <span className="text-foreground font-bold">Cybersecurity Analyst</span> with a strong focus on offensive security and real-world attack simulation. My work centers on identifying vulnerabilities, analyzing attack surfaces, and strengthening systems against evolving cyber threats.
+                    Cyber Security professional with hands-on experience in <span className="text-foreground font-bold">offensive and defensive security</span>, including penetration testing, threat detection, incident response, and security monitoring. Proficient in identifying vulnerabilities, analyzing security events, and enhancing organizational security through proactive assessment and mitigation strategies.
                   </p>
                   <p className="text-lg text-muted-foreground leading-relaxed font-medium">
-                    I specialize in <span className="text-foreground font-bold">Penetration Testing</span>, <span className="text-foreground font-bold">Web Application Security</span>, and <span className="text-foreground font-bold">AI-powered Security Solutions</span>. I have built and implemented tools such as vulnerability scanners, phishing simulation platforms, and AI-based intrusion detection systems to enhance proactive defense strategies.
+                    Experienced in utilizing industry-standard security tools and methodologies across <span className="text-foreground font-bold">web, network, and system environments</span>. Committed to continuous learning and contributing to the evolving cybersecurity landscape.
                   </p>
                 </div>
 
                 <div className="flex flex-wrap gap-4 mt-12">
-                  {['Pentesting', 'SecOps', 'Python', 'Exploit Dev', 'Cloud Security', 'Threat Hunting'].map((tag) => (
+                  {['Pentesting', 'SecOps', 'Red Teaming', 'Web App Security', 'Threat Hunting', 'Vulnerability Assessment'].map((tag) => (
                     <Badge key={tag} className="px-5 py-2.5 rounded-xl bg-secondary/50 text-foreground border-border font-bold hover:bg-primary hover:text-primary-foreground transition-all duration-300 shadow-sm cursor-default text-xs">
                       {tag}
                     </Badge>
@@ -66,7 +73,7 @@ export function About() {
               {/* Contact Details Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <a
-                  href="mailto:sathish1012cybok@gmail.com"
+                  href="mailto:bharaniarun2004@gmail.com"
                   className="glass-card p-10 group flex items-start gap-6 hover:border-primary/30"
                 >
                   <div className="w-16 h-16 rounded-2xl bg-secondary flex items-center justify-center text-muted-foreground group-hover:bg-primary group-hover:text-primary-foreground transition-all duration-500 shadow-inner">
@@ -74,7 +81,7 @@ export function About() {
                   </div>
                   <div>
                     <h4 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary mb-2">Primary Uplink</h4>
-                    <p className="text-lg font-bold text-foreground">sathish1012cybok@gmail.com</p>
+                    <p className="text-lg font-bold text-foreground">bharaniarun2004@gmail.com</p>
                   </div>
                 </a>
 
@@ -84,7 +91,7 @@ export function About() {
                   </div>
                   <div>
                     <h4 className="text-[10px] font-black uppercase tracking-[0.2em] text-primary mb-2">Location Intel</h4>
-                    <p className="text-lg font-bold text-foreground">Viluppuram, Tamil Nadu, India</p>
+                    <p className="text-lg font-bold text-foreground">Pudukkottai, Tamil Nadu, India</p>
                   </div>
                 </div>
               </div>
